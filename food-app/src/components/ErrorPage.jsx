@@ -6,6 +6,7 @@ const ErrorPage = () => {
     <div>
       <h1>Oops!</h1>
       <p>Something went wrong.</p>
+      <p>Please try Again after with correct input please</p>
       <p>{err?.status} — {err?.statusText}</p>
     </div>
   );
